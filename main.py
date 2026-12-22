@@ -9,7 +9,9 @@ import decky
 FLATPAK_APP = "com.spotify.Client"
 # Gamescope only lets Steam focus windows that carry a STEAM_GAME app ID, which windows
 # launched outside Steam don't have. This ID ("SPOT") is not a real Steam app.
-GAMESCOPE_APP_ID = 0x53504F54
+# Steam Input drops the top bits of the ID (8 bits before December 2026, 3 since), so the only bit set in the top byte
+# is one that both drop. The controller layout is saved under what's left, 5263188.
+GAMESCOPE_APP_ID = 0x40504F54
 STEAM_APP_ID = 769
 WINDOW_WAIT_SECONDS = 45
 RUNNING_POLL_SECONDS = 3

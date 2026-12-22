@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Fixes
+
+- The controller buttons work in Spotify again after the December 2026 Steam update. Steam had stopped using SpotifyDeck's controller layout. If you changed the layout in Steam, your changes are back too.
+
 ## 0.2.1 (2026-10-24)
 
 - The controller layout is also set up for the Steam Controller, for example on a Steam Machine. Before, SpotifyDeck only set it up for the Steam Deck's own controls. The README lists which controllers get the layout.
